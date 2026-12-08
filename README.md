@@ -145,6 +145,7 @@ Minecraft instance or server; use `/orbital terrain off` to disable permanent te
 - **`/orbital` does nothing:** cheats must be on in that world.
 - **A strike doesn't fire:** hold right-click for about half a second, and aim at land, not the sky.
 - **Effects are missing or look wrong:** please report the issue and include `logs/latest.log`. Shader-pack compatibility has not been tested yet.
+- **Some of the project source files are missing. I tried to get GitHub to upload the rest of the files, but it didn't work, and I'm too tired to try adding the remaining project source files.**
 
 ## Build it yourself
 
