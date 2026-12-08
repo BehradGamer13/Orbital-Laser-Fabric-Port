@@ -7,15 +7,15 @@ comes down from orbit: a beam, a crater, a mushroom cloud, a shockwave. This is 
 > **Strikes destroy the land for good.** Always try it in a brand new test world. Terrain damage starts **off**, so your
 > first strikes are only light and sound.
 
-## Screenshots
+## Test videos
 
-Minecraft 26.3 on Fabric, with the Tectonic terrain mod, Sodium, Voxy and the Complementary Reimagined shader pack (Iris).
-Click a picture to see it full size.
+These clips show two tests recorded with the current Fabric port. They are demonstrations of the build in its current experimental state; behavior and performance may vary.
 
-| | |
+| Nuke Testing | Black Hole Testing |
 |:---:|:---:|
-| [<img src="docs/1-tracking.jpg" alt="A glowing object descending from the sky">](docs/1-tracking.jpg)<br>**1. Tracking:** the object appears | [<img src="docs/2-inbound.jpg" alt="A burning payload falling toward the ground">](docs/2-inbound.jpg)<br>**2. Inbound:** the payload falls |
-| [<img src="docs/3-impact-shaders.jpg" alt="A mushroom cloud rising from a crater, with shaders on">](docs/3-impact-shaders.jpg)<br>**3. Impact,** with a shader pack | [<img src="docs/4-impact-vanilla.jpg" alt="A mushroom cloud over icy terrain, without shaders">](docs/4-impact-vanilla.jpg)<br>**4. Impact,** without shaders |
+| [![Nuke Testing](https://img.youtube.com/vi/XDf6mj2EcEM/hqdefault.jpg)](https://youtu.be/XDf6mj2EcEM) | [![Black Hole Testing](https://img.youtube.com/vi/uMudrF8BFZk/hqdefault.jpg)](https://youtu.be/uMudrF8BFZk) |
+
+Click either preview to watch the video on YouTube.
 
 ## What you need
 
@@ -33,9 +33,9 @@ Click a picture to see it full size.
    26.3**, and click **Install**. It adds a **Fabric** profile to your launcher.
 3. **Download Fabric API** from <https://modrinth.com/mod/fabric-api>. Choose the file for **Minecraft 26.3** (version
    `0.165.0+26.3`).
-4. **Download Orbital Laser:** the file `orbital-laser-0.1.0.jar` from the
-   [Releases page](https://github.com/Stink-O/orbital-laser/releases). If there is no release there yet, build the jar
-   yourself with the short steps under **Build it yourself** below.
+4. **Download Orbital Laser:** get the latest Fabric `.jar` attached to the
+   [Orbital Laser Fabric Port releases](https://github.com/BehradGamer13/Orbital-Laser-Fabric-Port/releases).
+   If no release is available yet, build the jar yourself with the short steps under **Build it yourself** below.
 5. **Put both `.jar` files in your `mods` folder.** Press `Windows key + R`, type `%appdata%\.minecraft\mods`, and press Enter.
    (If there is no `mods` folder, make one.) On Mac or Linux it is `.minecraft/mods` in your home folder.
 6. **Start the launcher, pick the Fabric profile, and play.** If you use another launcher (Prism, ATLauncher and so on),
@@ -52,8 +52,8 @@ Do not put the file ending in `-sources.jar` in `mods`: that one is only the sou
 5. When you want the real thing, type `/orbital terrain on`. It **permanently** digs craters and flattens land.
 6. `/orbital stop` ends every strike at once and clears its smoke, sounds and effects.
 
-You can fire as many strikes as you like, at once. You can also aim at far-away land (for example terrain drawn by a
-distance mod such as Voxy); the strike's sounds then arrive late and quiet, from its direction.
+You can fire as many strikes as you like, at once. You can also aim at far-away land; depending on distance, the
+strike's sounds may arrive later and quieter, from its direction.
 
 ## All the commands
 
@@ -70,11 +70,11 @@ The wheel saves personal settings through validated server packets, so those men
 Turning **terrain damage on** still needs operator permission; it is off by default.
 The wheel's **STOP STRIKES** control ends the caller's active strikes; operator `/orbital stop` ends every player's active strikes.
 
-## Works with
+## Testing notes
 
-Tested together with Sodium, **Iris shader packs** (Complementary Reimagined), Voxy and the Tectonic terrain mod, on
-Windows with an NVIDIA graphics card. The effects are drawn after the shader pack, so they show with shaders on.
-**Not tried:** Distant Horizons, Linux, macOS, AMD or Intel graphics, and multiplayer.
+Testing so far has been done on Windows with an NVIDIA graphics card. **Not yet tested:** shader packs, terrain mods,
+performance/optimization mods, Distant Horizons, Linux, macOS, AMD or Intel graphics, and multiplayer. Compatibility
+with these setups is not confirmed.
 
 Seed control is available as `/orbital seed 1-997`, `/orbital seed lock` (hold the last used seed), or
 `/orbital seed random`.
@@ -144,7 +144,7 @@ Minecraft instance or server; use `/orbital terrain off` to disable permanent te
 - **The game won't start:** check the table above. Everything must be for **Minecraft 26.3**.
 - **`/orbital` does nothing:** cheats must be on in that world.
 - **A strike doesn't fire:** hold right-click for about half a second, and aim at land, not the sky.
-- **No effects with a shader pack:** this should work. If it doesn't, please report it and include `logs/latest.log`.
+- **Effects are missing or look wrong:** please report the issue and include `logs/latest.log`. Shader-pack compatibility has not been tested yet.
 
 ## Build it yourself
 
