@@ -2,7 +2,7 @@
 
 Call down an **orbital laser strike** in Minecraft. Pick a laser from a menu, hold the Designator on a target, and a strike
 comes down from orbit: a beam, a crater, a mushroom cloud, a shockwave. This is the **Fabric** version of
-[Orbital Laser](https://github.com/Stink-O/orbital-laser) by Stink-O.
+[Orbital Laser](https://github.com/Stink-O/orbital-laser) by Stink-O created using @codex.
 
 > **Strikes destroy the land for good.** Always try it in a brand new test world. Terrain damage starts **off**, so your
 > first strikes are only light and sound.
